@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/styles.css"><title>Dashboard - PeopleDesk</title><script src="js/storage.js"></script><script src="js/auth.js"></script><script src="js/validators.js"></script><script src="js/ui.js"></script><script>if(!Auth.require())document.documentElement.hidden=true;</script></head>
+<body><div class="shell"><aside id="sidebar" class="sidebar"></aside>
+<main class="main">
+  <div class="page-head"><div><h1 id="welcome">Welcome</h1><p>Headcount and hiring at a glance.</p></div>
+    <a id="add-employee-btn" class="btn primary" href="employee-form.html">Add employee</a></div>
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><div class="label">Total employees</div><div id="stat-total" class="value">0</div></div>
+    <div class="stat"><div class="label">Active</div><div id="stat-active" class="value">0</div></div>
+    <div class="stat"><div class="label">Departments</div><div id="stat-departments" class="value">0</div></div>
+    <div class="stat"><div class="label">Monthly payroll</div><div id="stat-payroll" class="value">0</div></div>
+  </section>
+  <div class="grid-2">
+    <section class="panel"><h2>Recent hires</h2>
+      <div class="table-wrap"><table id="recent-hires"><thead><tr><th>Name</th><th>Department</th><th>Joined</th></tr></thead><tbody></tbody></table></div></section>
+    <section class="panel"><h2>Headcount by department</h2><ul id="dept-breakdown" class="bars"></ul></section>
+  </div>
+</main></div>
+<script src="js/dashboard.js"></script></body></html>

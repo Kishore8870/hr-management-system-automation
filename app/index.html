@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/styles.css"><title>Sign in - PeopleDesk</title></head>
+<body class="login-page">
+<main class="login-wrap">
+  <section class="login-brand" aria-hidden="true">
+    <div class="badge-card"><div class="slot"></div><div class="head">PeopleDesk</div>
+      <div class="body"><div class="photo">AS</div><div class="nm">Aarav Sharma</div><div class="rl">Software Engineer, Engineering</div></div><div class="code"></div></div>
+  </section>
+  <section class="login-panel">
+    <h1>Sign in to PeopleDesk</h1>
+    <p id="login-info" class="notice" role="status" hidden></p>
+    <p id="login-error" class="alert" role="alert" hidden></p>
+    <form id="login-form" novalidate>
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" autocomplete="username">
+      <p id="err-username" class="field-error"></p>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password">
+      <p id="err-password" class="field-error"></p>
+      <div class="form-actions"><button id="login-btn" class="btn primary" type="submit">Sign in</button></div>
+    </form>
+    <p class="hint">Demo account: <code>admin</code> / <code>Admin@123</code></p>
+  </section>
+</main>
+<script src="js/storage.js"></script><script src="js/auth.js"></script><script src="js/validators.js"></script><script src="js/ui.js"></script><script src="js/login.js"></script>
+</body></html>

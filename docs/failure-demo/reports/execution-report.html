@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Execution report - HR Management System - Failure Capture Demo</title><style>
+body{font:14px/1.5 system-ui,Segoe UI,Arial,sans-serif;margin:32px;color:#0f2a2e;background:#f2f5f1}h1{margin:0 0 4px}
+.cards{display:flex;gap:12px;margin:18px 0}.card{background:#fff;border:1px solid #d6ddd7;border-top:4px solid #0e6b66;padding:10px 18px;min-width:110px}
+.card b{display:block;font-size:26px}.card.f{border-top-color:#b3261e}.card.s{border-top-color:#f2b705}
+table{border-collapse:collapse;width:100%;background:#fff}th,td{border-bottom:1px solid #d6ddd7;padding:8px 10px;text-align:left;vertical-align:top}th{background:#e9eee9}
+tr.PASS b{color:#1e7b4a}tr.FAIL b{color:#b3261e}tr.FAIL{background:#fff7f6}tr.SKIP b{color:#8a5a00}.m{color:#586764;font-size:12px}.err{color:#b3261e;font-size:13px;margin-top:4px}
+img{display:block;max-width:360px;margin-top:8px;border:1px solid #d6ddd7}</style></head><body>
+<h1>Test execution report</h1><div class=m>HR Management System - Failure Capture Demo &middot; browser: chrome (headless: false) &middot; Java 21.0.13.1 &middot; run at 2026-12-20 05:10:00 &middot; duration 0.5 s</div>
+<div class=cards><div class=card><b>1</b>Total</div><div class=card><b>0</b>Passed</div><div class="card f"><b>1</b>Failed</div><div class="card s"><b>0</b>Skipped</div></div>
+<table><thead><tr><th>Class</th><th>Test case</th><th>Result</th><th>Time</th></tr></thead><tbody>
+<tr class=FAIL><td>FailureDemoTest</td><td>DEMO_001: Intentional failure - expects the wrong dashboard total to show the screenshot-on-failure feature<div class=err>Deliberately wrong expected value (the real total is 8) expected [99] but found [8]</div><a href="../screenshots/FailureDemoTest_intentionalFailureCapturesScreenshot_20261220_050959_394.png"><img src="../screenshots/FailureDemoTest_intentionalFailureCapturesScreenshot_20261220_050959_394.png" alt="failure screenshot"></a></td><td><b>FAIL</b></td><td>506 ms</td></tr>
+</tbody></table></body></html>

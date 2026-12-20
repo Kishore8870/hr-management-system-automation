@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/styles.css"><title>Employee details - PeopleDesk</title><script src="js/storage.js"></script><script src="js/auth.js"></script><script src="js/validators.js"></script><script src="js/ui.js"></script><script>if(!Auth.require())document.documentElement.hidden=true;</script></head>
+<body><div class="shell"><aside id="sidebar" class="sidebar"></aside>
+<main class="main">
+  <div class="page-head"><div><h1 id="view-heading">Employee details</h1><p id="view-subtitle"></p></div>
+    <div class="actions"><a id="back-btn" class="btn" href="employees.html">Back to list</a><a id="edit-btn" class="btn primary" href="#">Edit employee</a></div></div>
+  <section id="not-found" class="panel" hidden><h2>Employee not found</h2><p>No employee exists with this ID. It may have been deleted.</p></section>
+  <section id="details-panel" class="panel"><dl class="details">
+    <dt>Employee ID</dt><dd id="view-id"></dd><dt>Full name</dt><dd id="view-name"></dd><dt>Email</dt><dd id="view-email"></dd>
+    <dt>Phone</dt><dd id="view-phone"></dd><dt>Department</dt><dd id="view-department"></dd><dt>Designation</dt><dd id="view-designation"></dd>
+    <dt>Annual salary</dt><dd id="view-salary"></dd><dt>Join date</dt><dd id="view-joindate"></dd><dt>Status</dt><dd id="view-status"></dd></dl></section>
+</main></div>
+<script src="js/employee-view.js"></script></body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/styles.css"><title>Employees - PeopleDesk</title><script src="js/storage.js"></script><script src="js/auth.js"></script><script src="js/validators.js"></script><script src="js/ui.js"></script><script>if(!Auth.require())document.documentElement.hidden=true;</script></head>
+<body><div class="shell"><aside id="sidebar" class="sidebar"></aside>
+<main class="main">
+  <div class="page-head"><div><h1>Employees</h1><p>Search, review and maintain employee records.</p></div>
+    <a id="add-employee-btn" class="btn primary" href="employee-form.html">Add employee</a></div>
+  <div class="toolbar" role="search">
+    <input id="search-input" type="search" placeholder="Search by name, ID, email, designation or department" aria-label="Search employees">
+    <select id="department-filter" aria-label="Filter by department"><option value="">All departments</option></select>
+    <button id="search-btn" class="btn" type="button">Search</button>
+    <button id="clear-btn" class="btn" type="button">Clear</button>
+  </div>
+  <p id="result-count" class="meta" aria-live="polite"></p>
+  <div class="table-wrap">
+    <table id="employee-table"><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Department</th><th>Designation</th><th>Status</th><th>Actions</th></tr></thead><tbody></tbody></table>
+    <p id="empty-state" class="empty" hidden>No employees match your search.</p>
+  </div>
+</main></div>
+<div id="delete-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="delete-title" hidden>
+  <div class="box"><h2 id="delete-title">Delete employee</h2><p id="delete-modal-text"></p>
+    <div class="form-actions"><button id="cancel-delete" class="btn" type="button">Cancel</button><button id="confirm-delete" class="btn danger solid" type="button">Delete</button></div></div>
+</div>
+<script src="js/employees.js"></script></body></html>

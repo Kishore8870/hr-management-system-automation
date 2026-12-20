@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/styles.css"><title>Employee form - PeopleDesk</title><script src="js/storage.js"></script><script src="js/auth.js"></script><script src="js/validators.js"></script><script src="js/ui.js"></script><script>if(!Auth.require())document.documentElement.hidden=true;</script></head>
+<body><div class="shell"><aside id="sidebar" class="sidebar"></aside>
+<main class="main">
+  <div class="page-head"><div><h1 id="form-title">Add employee</h1><p id="form-subtitle">All fields are required.</p></div></div>
+  <section id="not-found" class="panel" hidden><h2>Employee not found</h2><p>No employee exists with this ID. It may have been deleted.</p><a id="back-to-list" class="btn" href="employees.html">Back to employees</a></section>
+  <form id="employee-form" class="panel" novalidate>
+    <div class="form-grid">
+      <div id="id-row" hidden><label for="emp-id">Employee ID</label><input id="emp-id" type="text" readonly></div><div id="id-spacer" hidden></div>
+      <div><label for="emp-name">Full name</label><input id="emp-name" type="text" autocomplete="off"><p id="err-name" class="field-error"></p></div>
+      <div><label for="emp-email">Email address</label><input id="emp-email" type="text" autocomplete="off"><p id="err-email" class="field-error"></p></div>
+      <div><label for="emp-phone">Phone number</label><input id="emp-phone" type="text" inputmode="numeric" autocomplete="off"><p id="err-phone" class="field-error"></p></div>
+      <div><label for="emp-department">Department</label><select id="emp-department"><option value="">Select department</option></select><p id="err-department" class="field-error"></p></div>
+      <div><label for="emp-designation">Designation</label><input id="emp-designation" type="text" autocomplete="off"><p id="err-designation" class="field-error"></p></div>
+      <div><label for="emp-salary">Annual salary (INR)</label><input id="emp-salary" type="text" inputmode="numeric" autocomplete="off"><p id="err-salary" class="field-error"></p></div>
+      <div><label for="emp-joindate">Join date</label><input id="emp-joindate" type="date"><p id="err-joinDate" class="field-error"></p></div>
+      <div><label for="emp-status">Status</label><select id="emp-status"></select></div>
+    </div>
+    <div class="form-actions"><button id="save-btn" class="btn primary" type="submit">Save employee</button><a id="cancel-btn" class="btn" href="employees.html">Cancel</a></div>
+  </form>
+</main></div>
+<script src="js/employee-form.js"></script></body></html>

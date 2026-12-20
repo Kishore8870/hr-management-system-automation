@@ -1,0 +1,30 @@
+caseId;name;email;phone;department;designation;salary;joinDate;errorField;expectedError
+empty-name;;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;name;Full name is required.
+name-too-short;A;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;name;Full name must be 2 to 50 characters.
+name-too-long-51;{REPEAT:a:51};rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;name;Full name must be 2 to 50 characters.
+name-with-digits;Rahul123;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;name;Full name can contain only letters, spaces, apostrophes, dots and hyphens.
+name-with-symbol;Rahul@Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;name;Full name can contain only letters, spaces, apostrophes, dots and hyphens.
+empty-email;Rahul Verma;;9123456780;Engineering;Analyst;450000;2023-05-10;email;Email address is required.
+email-missing-at;Rahul Verma;rahul.verma.peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;email;Enter a valid email address.
+email-missing-domain;Rahul Verma;rahul@;9123456780;Engineering;Analyst;450000;2023-05-10;email;Enter a valid email address.
+email-missing-tld;Rahul Verma;rahul@peopledesk;9123456780;Engineering;Analyst;450000;2023-05-10;email;Enter a valid email address.
+email-with-space;Rahul Verma;rahul verma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;email;Enter a valid email address.
+email-duplicate;Rahul Verma;aarav.sharma@peopledesk.test;9123456780;Engineering;Analyst;450000;2023-05-10;email;An employee with this email already exists.
+email-duplicate-different-case;Rahul Verma;AARAV.SHARMA@PEOPLEDESK.TEST;9123456780;Engineering;Analyst;450000;2023-05-10;email;An employee with this email already exists.
+empty-phone;Rahul Verma;rahul.verma@peopledesk.test;;Engineering;Analyst;450000;2023-05-10;phone;Phone number is required.
+phone-9-digits;Rahul Verma;rahul.verma@peopledesk.test;987654321;Engineering;Analyst;450000;2023-05-10;phone;Phone number must be 10 digits starting with 6, 7, 8 or 9.
+phone-11-digits;Rahul Verma;rahul.verma@peopledesk.test;98765432101;Engineering;Analyst;450000;2023-05-10;phone;Phone number must be 10 digits starting with 6, 7, 8 or 9.
+phone-with-letters;Rahul Verma;rahul.verma@peopledesk.test;98765abcde;Engineering;Analyst;450000;2023-05-10;phone;Phone number must be 10 digits starting with 6, 7, 8 or 9.
+phone-starts-with-5;Rahul Verma;rahul.verma@peopledesk.test;5123456789;Engineering;Analyst;450000;2023-05-10;phone;Phone number must be 10 digits starting with 6, 7, 8 or 9.
+no-department;Rahul Verma;rahul.verma@peopledesk.test;9123456780;;Analyst;450000;2023-05-10;department;Select a department.
+empty-designation;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;;450000;2023-05-10;designation;Designation is required.
+designation-too-short;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;A;450000;2023-05-10;designation;Designation must be 2 to 50 characters.
+empty-salary;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;;2023-05-10;salary;Salary is required.
+salary-letters;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;abc;2023-05-10;salary;Salary must be a whole number.
+salary-decimal;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;45000.50;2023-05-10;salary;Salary must be a whole number.
+salary-negative;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;-5000;2023-05-10;salary;Salary must be a whole number.
+salary-zero;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;0;2023-05-10;salary;Salary must be greater than zero.
+salary-above-maximum;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;10000001;2023-05-10;salary;Salary cannot exceed 10,000,000.
+empty-join-date;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;;joinDate;Join date is required.
+future-join-date;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;{FUTURE};joinDate;Join date cannot be in the future.
+join-date-before-1990;Rahul Verma;rahul.verma@peopledesk.test;9123456780;Engineering;Analyst;450000;1989-12-31;joinDate;Join date cannot be before 01 Jan 1990.

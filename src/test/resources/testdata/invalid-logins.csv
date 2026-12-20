@@ -1,0 +1,6 @@
+caseId,username,password,expectedError
+wrong-password,admin,WrongPass1,Invalid username or password.
+unknown-user,hradmin,Admin@123,Invalid username or password.
+both-wrong,foo,bar,Invalid username or password.
+sql-injection-attempt,' OR '1'='1,' OR '1'='1,Invalid username or password.
+password-is-case-sensitive,admin,admin@123,Invalid username or password.
